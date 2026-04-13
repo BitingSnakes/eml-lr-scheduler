@@ -1,0 +1,11 @@
+[project]
+name = "eml-lr-scheduler"
+version = "0.1.0"
+description = "https://arxiv.org/abs/2603.21852v2"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pytest>=9.0.3",
+    "torch>=2.11.0",
+    "transformers>=5.5.3",
+]
